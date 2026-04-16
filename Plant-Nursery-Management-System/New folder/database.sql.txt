@@ -1,0 +1,23 @@
+CREATE DATABASE nursery;
+
+USE nursery;
+
+CREATE TABLE plants (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(50),
+    quantity INT,
+    price DOUBLE
+);
+
+CREATE TABLE workers (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(50),
+    salary DOUBLE
+);
+
+CREATE TABLE sales (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    plant_name VARCHAR(50),
+    quantity INT,
+    total_price DOUBLE
+);
